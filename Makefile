@@ -1,6 +1,6 @@
 # Top-level shortcuts. The real build lives in Metallium-kernel; the other repositories sit next to it, which is the layout its Makefile expects.
 KERNEL := Metallium-kernel
-ARGS   := DESKTOP=../Eclipse-shell GREETER=../Metallium-greeter
+ARGS   := DESKTOP=../Metallium-window-service GREETER=../Metallium-greeter
 
 .PHONY: run test update
 

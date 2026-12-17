@@ -13,8 +13,8 @@ You need `qemu-system-aarch64`, a Rust toolchain (nightly, with the `aarch64-unk
 | [Metallium-kernel](https://github.com/MetalliumOS/Metallium-kernel) | The kernel, system programs, storage, program manager, tools |
 | [Metallium-networking](https://github.com/MetalliumOS/Metallium-networking) | IP stack, network service, virtio-net driver |
 | [Metallium-entropy](https://github.com/MetalliumOS/Metallium-entropy) | The virtio-rng driver |
-| [Eclipse-ui](https://github.com/MetalliumOS/Eclipse-ui) | The toolkit |
-| [Eclipse-shell](https://github.com/MetalliumOS/Eclipse-shell) | The desktop |
+| [Metallium-graphics](https://github.com/MetalliumOS/Metallium-graphics) | Drawing: command lists, the software renderer, surfaces, glass |
+| [Metallium-window-service](https://github.com/MetalliumOS/Metallium-window-service) | The desktop: window protocol, compositor, client library, the home screen |
 | [Metallium-greeter](https://github.com/MetalliumOS/Metallium-greeter) | The login screen |
 
 The board ports are not included, because the QEMU build does not need them and they are GPL-2.0-only: [Metallium-os-rock3c](https://github.com/MetalliumOS/Metallium-os-rock3c) (Radxa ROCK 3C) and [Metallium-fajita](https://github.com/MetalliumOS/Metallium-fajita) (OnePlus 6T).
