@@ -7,9 +7,6 @@
 [submodule "Metallium-entropy"]
 	path = Metallium-entropy
 	url = https://github.com/MetalliumOS/Metallium-entropy.git
-[submodule "Metallium-greeter"]
-	path = Metallium-greeter
-	url = https://github.com/MetalliumOS/Metallium-greeter.git
 [submodule "Metallium-window-service"]
 	path = Metallium-window-service
 	url = https://github.com/MetalliumOS/Metallium-window-service.git
