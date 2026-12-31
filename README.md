@@ -18,7 +18,7 @@ You need `qemu-system-aarch64`, a Rust toolchain (nightly, with the `aarch64-unk
 
 Two more pieces are not pinned here. [Metallium-camera](https://github.com/MetalliumOS/Metallium-camera), the camera stack, is fetched by Cargo when the desktop is built. [Metallium-std](https://github.com/MetalliumOS/Metallium-std), Rust's standard library, is only needed for apps written against it.
 
-The board ports are not included, because the QEMU build does not need them and they are GPL-2.0-only: [MetalliumOS-rock3c](https://github.com/MetalliumOS/MetalliumOS-rock3c) (Radxa ROCK 3C, parked for now) and [Metallium-fajita](https://github.com/MetalliumOS/Metallium-fajita) (OnePlus 6T).
+The board ports are not included, because the QEMU build does not need them and they are GPL-2.0-only: [MetalliumOS-rock3c](https://github.com/MetalliumOS/MetalliumOS-rock3c) (parked for now) and [Metallium-fajita](https://github.com/MetalliumOS/Metallium-fajita) (the phone).
 
 `make update` moves every folder to the newest commit of its repository; commit the result to move the pins.
 
